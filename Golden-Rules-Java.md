@@ -1,4 +1,3 @@
-# Golden Rules
 1) A class in java can inherit any other class using the keyword extends(Simple Inheritance).
 
 2) All members of the superclass are inherited in the subclass.
